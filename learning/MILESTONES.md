@@ -346,7 +346,7 @@ The targets progress from local mechanisms to global conclusions in each phase. 
 
 **Conceptual connection.** Explain why this is a difference in a charged physical resource under matched controls, not an advantage in runtime or gate count.
 
-**Canonical sources.** [interpretation](../science/interpretation.md); [critical spin-one](../science/critical-spin-one.md); [sister bath-supply comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/0564fc6e20b2cea1aa45c4250bb5ec564002527d/science/iid-spin-bath.md); anchor V.
+**Canonical sources.** [interpretation](../science/interpretation.md); [critical spin-one](../science/critical-spin-one.md); [sister bath-supply comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/5628770dbec780545c71daa53d190d704790928c/science/iid-spin-bath.md); anchor V.
 
 ### M29 Scope, endpoints and attribution
 
