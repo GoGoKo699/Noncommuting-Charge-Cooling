@@ -1,10 +1,9 @@
 # Operational model
 
-Let the target be a spin one-half and the bath consist of exactly $`n`$ independent spin-one-half particles. We use units with $`\hbar=1`$, and define $`J_a=\frac12\sum_{i=0}^{n}\sigma_a^{(i)}`$ for the total spin of target (site zero) and bath. The bath is supplied in the state
+Let the target be a spin one-half and the bath consist of exactly $`n`$ independent spin-one-half particles. We use units with $`\hbar=1`$, and define $`J_a=\frac12\sum_{i=0}^{n}\sigma_a^{(i)}`$ for the total spin of target (site zero) and bath. The bath is supplied at fixed polarization $`1/2\lt q\lt1`$ in the state
 
 ~~~math
-\tau^{\otimes n},\qquad \tau=\mathrm{diag}(q,1-q),\qquad b=(1-q)/q,
-\qquad 1/2<q<1 .
+\tau^{\otimes n},\qquad \tau=\mathrm{diag}(q,1-q),\qquad b=(1-q)/q.
 ~~~
 
 Up and down are eigenvectors of $`\sigma_z`$ with eigenvalues +1 and -1. The channel implemented by an allowed unitary is
