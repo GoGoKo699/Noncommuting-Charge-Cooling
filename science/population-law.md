@@ -2,7 +2,7 @@
 
 ## Setting and statement
 
-The target is one spin-1/2, initially down. The only supplied resource is a bath of $`n`$ independent spin-1/2 systems, each in $`\tau=\operatorname{diag}(q,1-q)`$ in the up/down basis. Fix $`1/2<q<1`$ and define
+The target is one spin-1/2, initially down. The only supplied resource is a bath of $`n`$ independent spin-1/2 systems, each in $`\tau=\mathrm{diag}(q,1-q)`$ in the up/down basis. Fix $`1/2\lt q\lt 1`$ and define
 
 ```math
 b=\frac{1-q}{q},\qquad \mu=q-\frac12.
@@ -16,7 +16,7 @@ For either conservation model, define the optimum failure probability
 
 The minimization is over deterministic joint unitaries on the target and precisely these bath spins, followed by discarding the bath. In the Abelian model $`U`$ commutes with total $`J_z`$; in the non-Abelian model it commutes with all three collective spin generators $`J_x,J_y,J_z`$. There is no auxiliary system, measurement, postselection, external directional reference, or bath replenishment. Unrestricted collective invariant unitaries are allowed; no assumption of efficient synthesis or geometric locality is made.
 
-**Theorem.** For fixed $`1/2<q<1`$, the optimum under full rotational conservation satisfies
+**Theorem.** For fixed $`1/2\lt q\lt 1`$, the optimum under full rotational conservation satisfies
 
 ```math
 \boxed{\lim_{n\to\infty}n\,\delta_n^{SU(2)}
@@ -49,7 +49,7 @@ Both classes of joint unitaries preserve $`\tau^{\otimes(n+1)}`$, which is propo
 p'=p+t(1-p/q).
 ```
 
-For $`p<q`$, the extreme Gibbs-preserving transfer is attained at $`t=1`$ (the beta-swap population map). Its deficit in achievable up population is exactly $`(1-p/q)\delta`$. In particular, for a maximally mixed target the endpoint is $`1-b/2`$, not one. The theorem does not claim purification of an arbitrary input to a pure up state.
+For $`p\lt q`$, the extreme Gibbs-preserving transfer is attained at $`t=1`$ (the beta-swap population map). Its deficit in achievable up population is exactly $`(1-p/q)\delta`$. In particular, for a maximally mixed target the endpoint is $`1-b/2`$, not one. The theorem does not claim purification of an arbitrary input to a pure up state.
 
 ## Abelian proof: a binomial dimension imbalance
 
@@ -105,7 +105,7 @@ p_j&=C_n g_j b^{-j}Z_j ,
 \end{aligned}
 ```
 
-where $`C_n`$ is the normalization. Thus the conditional moments of $`r`$ are bounded uniformly in $`j`$ (for fixed $`b<1`$). Also $`m=K-n/2`$ in distribution with $`K\sim\mathrm{Bin}(n,q)`$. From binomial concentration, the geometric tail for $`r`$, and $`j=m+r`$, it follows that $`j/n\to\mu`$ in probability, with exponentially small tails for any fixed nonzero deviation. In particular, the typical set
+where $`C_n`$ is the normalization. Thus the conditional moments of $`r`$ are bounded uniformly in $`j`$ (for fixed $`b\lt 1`$). Also $`m=K-n/2`$ in distribution with $`K\sim\mathrm{Bin}(n,q)`$. From binomial concentration, the geometric tail for $`r`$, and $`j=m+r`$, it follows that $`j/n\to\mu`$ in probability, with exponentially small tails for any fixed nonzero deviation. In particular, the typical set
 
 ```math
 T_n=\{j:j\geq \mu n/2\}
@@ -142,7 +142,7 @@ v\frac{r}{2j-1}\frac{s_j}{g_j}
 }
 ```
 
-At the extremal magnetic weights, a forbidden down amplitude is zero. At small spin $`j<1`$ an absent branch is omitted; these sectors fall outside $`T_n`$ once $`n`$ is sufficiently large, so no singular denominator is used there. The full probability is the average over $`p_j`$ and $`\Pr(r\mid j)`$. The identity is valid for arbitrary multiplicity unitaries, not just swap constructions.
+At the extremal magnetic weights, a forbidden down amplitude is zero. At small spin $`j\lt 1`$ an absent branch is omitted; these sectors fall outside $`T_n`$ once $`n`$ is sufficiently large, so no singular denominator is used there. The full probability is the average over $`p_j`$ and $`\Pr(r\mid j)`$. The identity is valid for arbitrary multiplicity unitaries, not just swap constructions.
 
 ## Achievability: exchange multiplicity branches
 

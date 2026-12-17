@@ -12,7 +12,7 @@ e_n^{SU(2)}=\min_U\frac12\|\Lambda_U-\mathcal B_b\|_\diamond,
 b=\frac{1-q}{q},\quad \mu=q-\frac12.
 ```
 
-For each fixed $`1/2<q<1`$,
+For each fixed $`1/2\lt q\lt 1`$,
 
 ```math
 \boxed{\lim_{n\to\infty} n e_n^{SU(2)}
@@ -43,7 +43,7 @@ where $`P_j`$ is the multiplicity-space projector of rank $`g_{j+1}`$ onto the f
 \begin{aligned}
 a_2&=\|A_j\|_F^2/g_j=1-R_j+t^2R_j,\\
 d_2&=\|D_j\|_F^2/g_j=t^2,\\
-a_d&=\operatorname{Tr}(A_jD_j)/g_j=t(1-R_j)+t^2R_j.
+a_d&=\mathrm{Tr}(A_jD_j)/g_j=t(1-R_j)+t^2R_j.
 \end{aligned}
 ```
 
@@ -118,7 +118,7 @@ Every candidate channel preserves the target bath state and is phase covariant. 
 Z\otimes(b\delta\rho_{\uparrow\uparrow}-\delta\rho_{\downarrow\downarrow}),
 ```
 
-with $`Z=|\uparrow\rangle\langle\uparrow|-|\downarrow\rangle\langle\downarrow|`$. Its trace norm is at most $`2\delta`$, since $`b<1`$ and the traces of the diagonal blocks sum to one. The off-diagonal part has trace norm at most $`2|c|\|\rho_{\uparrow\downarrow}\|_1`$, itself bounded by $`|c|`$ using positivity of the input blocks. Consequently for every permissible channel
+with $`Z=|\uparrow\rangle\langle\uparrow|-|\downarrow\rangle\langle\downarrow|`$. Its trace norm is at most $`2\delta`$, since $`b\lt 1`$ and the traces of the diagonal blocks sum to one. The off-diagonal part has trace norm at most $`2|c|\|\rho_{\uparrow\downarrow}\|_1`$, itself bounded by $`|c|`$ using positivity of the input blocks. Consequently for every permissible channel
 
 ```math
 \delta\leq\tfrac12\|\Lambda_U-\mathcal B_b\|_\diamond

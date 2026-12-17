@@ -3,14 +3,14 @@
 Let the target be a spin one-half and the bath consist of exactly $`n`$ independent spin-one-half particles. We use units with $`\hbar=1`$, and define $`J_a=\frac12\sum_{i=0}^{n}\sigma_a^{(i)}`$ for the total spin of target (site zero) and bath. The bath is supplied in the state
 
 ~~~math
-\tau^{\otimes n},\qquad \tau=\operatorname{diag}(q,1-q),\qquad b=(1-q)/q,
+\tau^{\otimes n},\qquad \tau=\mathrm{diag}(q,1-q),\qquad b=(1-q)/q,
 \qquad 1/2<q<1 .
 ~~~
 
 Up and down are eigenvectors of $`\sigma_z`$ with eigenvalues +1 and -1. The channel implemented by an allowed unitary is
 
 ~~~math
-\Lambda_U(\rho)=\operatorname{Tr}_B[U(\rho\otimes\tau^{\otimes n})U^\dagger].
+\Lambda_U(\rho)=\mathrm{Tr}_B[U(\rho\otimes\tau^{\otimes n})U^\dagger].
 ~~~
 
 | Model | Exact constraint |

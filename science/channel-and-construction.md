@@ -12,14 +12,14 @@ An ensemble of $`n`$ spin-half bath particles decomposes as a direct sum of spin
 g_j={n\choose n/2-j}-{n\choose n/2-j-1}.
 ```
 
-Here $`j=n/2,n/2-1,\ldots`$ down to zero or one-half, and nonexistent multiplicities are zero. Each spin has state $`\tau=\operatorname{diag}(q,1-q)`$ with fixed $`1/2<q<1`$. Write $`b=(1-q)/q`$, $`h=-\ln b`$ and $`Z=e^{h/2}+e^{-h/2}`$. The bath density operator is $`e^{hJ_{B,z}}/Z^n`$. Conditional on spin $`j`$, multiplicities are uniformly mixed and the distance $`r=j-m`$ below the highest magnetic weight has distribution
+Here $`j=n/2,n/2-1,\ldots`$ down to zero or one-half, and nonexistent multiplicities are zero. Each spin has state $`\tau=\mathrm{diag}(q,1-q)`$ with fixed $`1/2\lt q\lt 1`$. Write $`b=(1-q)/q`$, $`h=-\ln b`$ and $`Z=e^{h/2}+e^{-h/2}`$. The bath density operator is $`e^{hJ_{B,z}}/Z^n`$. Conditional on spin $`j`$, multiplicities are uniformly mixed and the distance $`r=j-m`$ below the highest magnetic weight has distribution
 
 ```math
 \Pr(r\mid j)=\frac{b^r}{\sum_{s=0}^{2j}b^s},
 \qquad 0\le r\le 2j.
 ```
 
-In particular, $`\mathbb E(r\mid j)\le b/(1-b)`$. Also, for any fixed $`0<\kappa<q-1/2`$, the probability of $`j<\kappa n`$ is exponentially small in $`n`$: the measured bath magnetic weight is a binomial up-count minus $`n/2`$, and $`j\ge |m|`$. The proof uses this concentration to bound errors on all outcomes, not to postselect.
+In particular, $`\mathbb E(r\mid j)\le b/(1-b)`$. Also, for any fixed $`0\lt \kappa\lt q-1/2`$, the probability of $`j\lt \kappa n`$ is exponentially small in $`n`$: the measured bath magnetic weight is a binomial up-count minus $`n/2`$, and $`j\ge |m|`$. The proof uses this concentration to bound errors on all outcomes, not to postselect.
 
 Coupling the target spin half to the bath yields two possible total spins $`J=j\pm1/2`$. For a fixed $`J`$, call its two multiplicity branches $`a_J`$ (bath spin $`J-1/2`$) and $`b_J`$ (bath spin $`J+1/2`$). Schur's lemma gives the exact form of every allowed SU(2)-invariant unitary,
 
@@ -99,7 +99,7 @@ Average over multiplicity, $`r`$ and $`j`$, bounding atypical overlap by one. Th
 
 Every allowed unitary preserves the total product state $`\tau^{\otimes(n+1)}`$ and hence the reduced channel preserves $`\tau`$. If the probability of up given down is $`1-\delta`$, the probability of down given up is $`b(1-\delta)`$. Both population matrix units consequently have trace-norm error from beta-swap at most $`2\delta`$. The off-diagonal matrix units have trace-norm error $`|c|`$.
 
-For a target-reference state $`\rho=\sum_{s,t}|s\rangle\langle t|\otimes\rho_{st}`$, the diagonal-block trace weights sum to one, and positivity gives $`\|\rho_{\uparrow\downarrow}\|_1\leq\sqrt{\operatorname{Tr}\rho_{\uparrow\uparrow}\operatorname{Tr}\rho_{\downarrow\downarrow}}\leq1/2`$. Thus, using the trace-norm triangle inequality and multiplicativity on tensor products,
+For a target-reference state $`\rho=\sum_{s,t}|s\rangle\langle t|\otimes\rho_{st}`$, the diagonal-block trace weights sum to one, and positivity gives $`\|\rho_{\uparrow\downarrow}\|_1\leq\sqrt{\mathrm{Tr}\rho_{\uparrow\uparrow}\mathrm{Tr}\rho_{\downarrow\downarrow}}\leq1/2`$. Thus, using the trace-norm triangle inequality and multiplicativity on tensor products,
 
 ```math
 \|[(\Lambda_U-\mathcal B_b)\otimes I](\rho)\|_1
@@ -125,7 +125,7 @@ If only $`J_z`$ is conserved, in a sector with $`k`$ total up spins the down-tar
 \qquad K\sim\mathrm{Bin}(n,q).
 ```
 
-The only way this exchange permutation can preserve coherence between up and down inputs with a common bath label is if both input basis vectors remain fixed. For a fixed bath up-count $`k`$, an unpaired down label can occur only if $`k<(n+1)/2`$, whereas an unpaired up label can occur only if $`k>(n-1)/2`$: the latter is in total-count sector $`k+1`$. Thus for odd $`n`$ there is no common bath up-count at which both residual sets are nonempty.
+The only way this exchange permutation can preserve coherence between up and down inputs with a common bath label is if both input basis vectors remain fixed. For a fixed bath up-count $`k`$, an unpaired down label can occur only if $`k\lt (n+1)/2`$, whereas an unpaired up label can occur only if $`k\gt (n-1)/2`$: the latter is in total-count sector $`k+1`$. Thus for odd $`n`$ there is no common bath up-count at which both residual sets are nonempty.
 
 For even $`n\geq2`$, the only overlap in possible up-counts is $`k=n/2`$. At that count, each residual set has cardinality
 
