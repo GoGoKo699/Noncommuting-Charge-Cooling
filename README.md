@@ -2,7 +2,7 @@
 
 **How much larger must a finite thermal reservoir be when an interaction must conserve three noncommuting spin components instead of just one?**
 
-Consider a target spin and a reservoir of $`n`$ independently prepared, identically polarized spins, with up probability $`1/2\lt q\lt1`$. The task is the complete Gibbs-preserving beta-swap channel, not unconditional replacement by a pure state. Only a single joint conserving unitary and discarding the reservoir are permitted. We compare exact conservation of total z-spin with exact conservation of all three total spin components, without an extra reference system.
+For the original qubit result, consider a target spin one-half and a reservoir of $`n`$ independently prepared, identically polarized spins, with up probability $`1/2\lt q\lt1`$. The task is the complete Gibbs-preserving beta-swap channel, not unconditional replacement by a pure state. Only a single joint conserving unitary and discarding the reservoir are permitted. We compare exact conservation of total z-spin with exact conservation of all three total spin components, without an extra reference system.
 
 ## Main result
 
@@ -40,10 +40,28 @@ The effect appears at small sizes, too. For example, a maximally mixed target an
 
 See the [exact finite-bath analysis](science/finite-bath.md) for the three-spin optimum and an attaining unitary.
 
+## Critical spin-one branching: when the leading penalty disappears
+
+For a spin-one rather than a spin-half target, let the energies be 0, 1, 2, fix the critical Gibbs ratio $`r=(\sqrt5-1)/2`$, and target the dephasing channel that sends both excitations to ground and the ground to the excited mixture $`(r,r^2)`$. Use the same independent spin-half reservoir and the same two conservation laws. Write $`p_k=\binom nk r^k/(1+r)^n`$ and $`B_n=\max_k(p_k+r^2p_{k-1})`$. The [complete-channel theorem](science/critical-spin-one.md) gives
+
+~~~math
+\begin{aligned}
+B_n&\le e_n^Z\le e_n^{SU(2)}\le B_n+O(n^{-1}),\\
+\lim_{n\to\infty}\sqrt n\,e_n^Z
+&=\lim_{n\to\infty}\sqrt n\,e_n^{SU(2)}
+=\frac{1+r^2}{\sqrt{2\pi r^3}}.
+\end{aligned}
+~~~
+
+Unlike the original qubit task, the leading error is governed by branching rather than the smaller recoupling correction. Both gap-one coherences, their transfers and the gap-two coherence are controlled by one deterministic invariant unitary. The [finite analysis](science/critical-spin-one-finite.md) also certifies a strict four-bath-spin separation: the z-only optimum is $`B_4=2\sqrt5-4\approx0.472136`$, while the invariant optimum lies between approximately 0.474365079 and 0.4985.
+
+**Sister:** [Thermal-Bath-Branching-Cost](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost) compares arbitrary engineered thermal baths with the [identical-spin resource law](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/5628770dbec780545c71daa53d190d704790928c/science/iid-spin-bath.md). At criticality arbitrary-spectrum bath dimension has optimal order $`\exp(\Theta(1/\varepsilon))`$, while the fixed independent spins require $`\exp(\Theta(1/\varepsilon^2))`$ under either symmetry. The different rate concerns the bath-supply restriction, not a stronger conservation law on the same bath.
+
 ## Explore the result
 
 - [Scientific account](science/README.md): precise task, converse and constructive bounds, boundary behavior.
 - [Complete-channel coefficient](science/diamond-prefactor.md): deterministic coherence cancellation.
+- [Critical spin-one channel](science/critical-spin-one.md): sharp leading branching law under both symmetries; [finite certificates](science/critical-spin-one-finite.md).
 - [Verification](verification/README.md): finite-size calculations and direct matrix checks.
 - [Related work](references/RELATED_WORK.md): finite-bath cooling, non-Abelian thermodynamics and covariant purification.
 - [Learning route](learning/README.md) and [30 milestones](learning/MILESTONES.md): from the review of noncommuting charges to the new spin-sector arguments.

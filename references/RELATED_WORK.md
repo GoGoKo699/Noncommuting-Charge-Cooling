@@ -1,6 +1,6 @@
 # Related work and scientific boundary
 
-The task in this repository is a one-step channel implementation, not equilibration, unrestricted algorithmic cooling, or purification of a collection of replaceable spins. A fixed target spin and exactly $`n`$ bath spins in the independent state $`\tau^{\otimes n}`$ are supplied. The bath polarization $`q`$ is fixed in $`(1/2,1)`$. We compare the same beta-swap target and bath under exact collective $`J_z`$ conservation and exact collective $`J_x,J_y,J_z`$ conservation. The bath is consumed, no other spin or directional reference is supplied, and the unitary acts on target and bath alone.
+The original qubit task in this repository is a one-step channel implementation, not equilibration, unrestricted algorithmic cooling, or purification of a collection of replaceable spins. A fixed target spin and exactly $`n`$ bath spins in the independent state $`\tau^{\otimes n}`$ are supplied. The bath polarization $`q`$ is fixed in $`(1/2,1)`$. We compare the same beta-swap target and bath under exact collective $`J_z`$ conservation and exact collective $`J_x,J_y,J_z`$ conservation. The bath is consumed, no other spin or directional reference is supplied, and the unitary acts on target and bath alone.
 
 ## Cooling under symmetries: the closest question
 
@@ -32,3 +32,9 @@ The mathematical ancestry above includes the target population map, the Abelian 
 The comparison is for fixed polarization and the stated interface; it does not establish efficient synthesis, a minimum duration or work cost, a uniform-in-temperature limit, or a law for more general baths, additional catalysts, batteries, or arbitrary noncommuting charge algebras. The cited works are focused antecedents, not a comprehensive literature survey or proof of priority.
 
 Machine-readable records: [references.bib](references.bib).
+
+## Critical spin-one extension and the sister boundary
+
+The [critical spin-one channel theorem](../science/critical-spin-one.md) and [finite-size certificates](../science/critical-spin-one-finite.md) address the same additional-charge question with a multilevel target. Scharlau–Müller's finite-bath rank obstruction is a direct antecedent of the shell-capacity estimate, and Xuereb et al.'s Appendix F.2 identifies the noncommuting-charge question in state cooling. Neither gives this complete-channel matching leading error for a fixed spin reservoir and two critical branching transitions.
+
+[Thermal-Bath-Branching-Cost](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost) addresses the cost of arbitrary finite Gibbs-bath spectra. It supplies the critical branching mechanism; this repository supplies the multiplicity-exchange lift with deterministic sign choices and a complete-channel recoupling estimate. The [fixed-iid-bath corollary](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/5628770dbec780545c71daa53d190d704790928c/science/iid-spin-bath.md) contrasts its dimension growth with optimized arbitrary spectra. For the spin-one critical ratio both symmetries have the same sharp leading error. Equal leading coefficients do not imply finite-size equality: a strict four-spin symmetry separation is certified. This is a targeted comparison, not a general no-penalty claim, exact finite-size SU(2) optimum, or exhaustive novelty search.

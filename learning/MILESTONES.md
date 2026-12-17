@@ -2,7 +2,7 @@
 
 This map organizes the science of noncommuting-charge cooling into exactly **30 milestones**. It is project-defined and shared by every reader; it does not assume a particular learner's background or prior assessment.
 
-The allocation is **12 background/preliminaries** milestones and **18 narrative/innovation** milestones. The background connects qubit states, exact spin conservation, Gibbs preservation, channel error and angular-momentum representations into the matched operational question. The narrative then develops two optimal population-transfer mechanisms, their complete-channel implications, one finite-size example and the physical resource comparison.
+The allocation is **12 background/preliminaries** milestones and **18 narrative/innovation** milestones. The background connects qubit states, exact spin conservation, Gibbs preservation, channel error and angular-momentum representations into the matched operational question. The narrative then develops two optimal population-transfer mechanisms, their complete-channel implications, finite-size examples, the critical spin-one branch and the physical resource comparison.
 
 The selected educational anchor is [Majidy et al., *Noncommuting conserved charges in quantum thermodynamics and beyond*](MAJIDY_BRIDGE.md). Its verified source sections, notation mapping and project-specific bridge are given separately. Section pointers below refer to arXiv:2306.00054v2; "local" indicates derivations supplied by this project rather than the review.
 
@@ -16,7 +16,7 @@ The targets progress from local mechanisms to global conclusions in each phase. 
 
 **Understanding target.** Interpret the target as a two-level quantum system and the bath as a tensor product of n independent, identically prepared spins. Distinguish the number of bath spins from Hilbert-space dimension and from repetitions of an experiment.
 
-**Prerequisites.** None within the map..
+**Prerequisites.** None within the map.
 
 **Conceptual connection.** Know why bath correlations or a refreshed supply would alter the resource model.
 
@@ -316,37 +316,37 @@ The targets progress from local mechanisms to global conclusions in each phase. 
 
 **Central question.** How are the population and coherence calculations converted into worst-case channel bounds?
 
-**Understanding target.** Use the diagonal and off-diagonal blocks of a target-reference state to bound the half-diamond error between the population deficit and that deficit plus half the coherence magnitude. For zero coherence, recognize equality. Combine with the population limit and the adjusted exchange to recover the sharp SU(2) coefficient; for U(1), explain the disjoint unmatched-label choice and recover the exact finite-size half-diamond optimum, with its exponential order and polynomial prefactor.
+**Understanding target.** Use the diagonal and off-diagonal blocks of a target-reference state to bound the half-diamond error between the population deficit and that deficit plus half the coherence magnitude. For zero coherence, recognize equality. Combine with the population limit and the adjusted exchange to recover the sharp SU(2) coefficient; for U(1), explain the disjoint unmatched-label choice and recover the exact finite-size half-diamond optimum, with its exponential order and polynomial prefactor. For the critical spin-one extension, compare the two gap-one self and two cross coefficients: why do equal energy shifts imply simultaneous dominance (or simultaneous suppression) of the Clebsch–Gordan Gram factors?
 
 **Prerequisites.** M09, M16, M23–M25.
 
-**Conceptual connection.** Explain why the full rotationally invariant channel has the same leading coefficient as its population failure, while the commuting complete-channel result gives a matched order rather than its exact asymptotic coefficient.
+**Conceptual connection.** Explain why the full rotationally invariant channel has the same leading coefficient as its population failure, while the commuting complete-channel result gives a matched order rather than its exact asymptotic coefficient. See how the larger spin-one branching deficit instead dominates order-1/n recoupling loss.
 
-**Canonical sources.** [channel and construction](../science/channel-and-construction.md); [sharp complete-channel prefactor](../science/diamond-prefactor.md); anchor Local proof.
+**Canonical sources.** [channel and construction](../science/channel-and-construction.md); [sharp complete-channel prefactor](../science/diamond-prefactor.md); [critical spin-one branching](../science/critical-spin-one.md); anchor Local proof.
 
 ### M27 Three-spin cooling as a finite example
 
 **Central question.** When is improvement over exchanging a single thermal spin first possible?
 
-**Understanding target.** Read the finite-bath sector and multiplicity optimization for one, two and three bath spins with an initially maximally mixed target. Interpret the explicit three-spin optimum and its comparison to the commuting optimum at the same q.
+**Understanding target.** Read the finite-bath sector and multiplicity optimization for one, two and three bath spins with an initially maximally mixed target. Interpret the explicit three-spin optimum and its comparison to the commuting optimum at the same q. Contrast the spin-one triplet-swap optima at n=2,3 and the strict n=4 separation: exact Z and an invariant interval, not an exact invariant optimum.
 
 **Prerequisites.** M08, M14, M20.
 
 **Conceptual connection.** See the onset of a genuine cooling advantage and the strict conservation penalty before taking the large-n limit.
 
-**Canonical sources.** [finite bath](../science/finite-bath.md); anchor Local worked example.
+**Canonical sources.** [finite bath](../science/finite-bath.md); [spin-one certificates](../science/critical-spin-one-finite.md); anchor Local worked example.
 
 ### M28 Resource separation at fixed polarization
 
 **Central question.** What does an accuracy requirement cost physically?
 
-**Understanding target.** Combine the complete-channel asymptotic orders for commuting and noncommuting controls. Solve for the required n at small error, comparing logarithmic bath-spin cost with inverse-linear cost; keep constants dependent on fixed q.
+**Understanding target.** Combine the complete-channel asymptotic orders for commuting and noncommuting controls. Solve for the required n at small error, comparing logarithmic bath-spin cost with inverse-linear cost; keep constants dependent on fixed q. For critical spin one, derive the same leading inverse-square spin cost for both symmetries from the binomial mode and adjacent probabilities. Distinguish the exponential-in-inverse-square iid bath dimension from the engineered arbitrary-spectrum critical dimension law.
 
 **Prerequisites.** M12, M16, M24, M26.
 
 **Conceptual connection.** Explain why this is a difference in a charged physical resource under matched controls, not an advantage in runtime or gate count.
 
-**Canonical sources.** [interpretation](../science/interpretation.md); anchor V.
+**Canonical sources.** [interpretation](../science/interpretation.md); [critical spin-one](../science/critical-spin-one.md); [sister bath-supply comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/5628770dbec780545c71daa53d190d704790928c/science/iid-spin-bath.md); anchor V.
 
 ### M29 Scope, endpoints and attribution
 
@@ -365,12 +365,12 @@ See also [primary source comparisons](../references/RELATED_WORK.md) and [finite
 
 **Central question.** How do the two optimization mechanisms yield one matched conclusion?
 
-**Understanding target.** Explain the common physical task, the commuting rank-matching construction, the noncommuting multiplicity-and-coupling constraint, the optimal population error, and the full-channel guarantee in one coherent account. State why the difference concerns exact conservation of extra noncommuting charges rather than the thermal-state form alone.
+**Understanding target.** Explain the common physical task, the commuting rank-matching construction, the noncommuting multiplicity-and-coupling constraint, the optimal population error, and the full-channel guarantee in one coherent account. State why the difference concerns exact conservation of extra noncommuting charges rather than the thermal-state form alone. Explain why the result changes for the critical spin-one target: two branches create a common order-1/sqrt(n) deficit larger than the order-1/n recoupling correction.
 
 **Prerequisites.** M01–M29.
 
 **Conceptual connection.** Recover the end-to-end comparison and its limits without replacing the authoritative proofs or confusing the controlled operation with equilibration.
 
-**Canonical sources.** [interpretation](../science/interpretation.md); anchor I–III, V.
+**Canonical sources.** [interpretation](../science/interpretation.md); [critical spin-one](../science/critical-spin-one.md); anchor I–III, V.
 
 Continue through the [science index](../science/README.md) for the precise proofs. The [learning overview](README.md) supplies a shorter route for an initial reading.
