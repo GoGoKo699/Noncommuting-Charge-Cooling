@@ -16,7 +16,7 @@ For two bath spins, the triplet carries unnormalized weights $`(r^2,r^3,r^4)`$ a
 
 ~~~math
 \mathcal E(\rho)
-=\operatorname{Tr}(\rho)\operatorname{diag}(r^2,r^3,r^4)+r^3\rho.
+=\mathrm{Tr}(\rho)\mathrm{diag}(r^2,r^3,r^4)+r^3\rho.
 ~~~
 
 Both gap-one self-multipliers and the gap-two multiplier are $`r^3`$; the cross transfers vanish. Thus the channel is not fully dephasing. Nevertheless $`\mathcal E-r^2\mathcal T`$ is completely positive: its Choi matrix is the diagonal nonnegative replacement residual plus $`r^3`$ times the identity-channel Choi matrix. As the trace scaling is $`1-r^2=r`$, this implies
