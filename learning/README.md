@@ -15,7 +15,7 @@ Consequently the number of supplied bath spins needed for error $`\varepsilon`$ 
 
 ## Compare two target channels
 
-Changing only the target to spin one and choosing the critical ratio $`r=(\sqrt5-1)/2`$ gives a different result: both symmetry classes have the sharp leading half-diamond error $`(1+r^2)/\sqrt{2\pi r^3n}`$. The [critical spin-one chapter](../science/critical-spin-one.md) follows branching rank counting, matched multiplicity exchanges, deterministic sign cancellation and the full Clebsch–Gordan Gram estimate; [finite checks](../science/critical-spin-one-finite.md) show a strictly higher invariant error at four bath spins. The [sister resource comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/0564fc6e20b2cea1aa45c4250bb5ec564002527d/science/iid-spin-bath.md) distinguishes the identical independent bath assumption from arbitrary bath-Hamiltonian design.
+Changing only the target to spin one and choosing the critical ratio $`r=(\sqrt5-1)/2`$ gives a different result: both symmetry classes have the sharp leading half-diamond error $`(1+r^2)/\sqrt{2\pi r^3n}`$. The [critical spin-one chapter](../science/critical-spin-one.md) follows branching rank counting, matched multiplicity exchanges, deterministic sign cancellation and the full Clebsch–Gordan Gram estimate; [finite checks](../science/critical-spin-one-finite.md) show a strictly higher invariant error at four bath spins. The [sister resource comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/5628770dbec780545c71daa53d190d704790928c/science/iid-spin-bath.md) distinguishes the identical independent bath assumption from arbitrary bath-Hamiltonian design.
 
 ## Reading route
 

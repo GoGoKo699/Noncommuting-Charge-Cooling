@@ -11,7 +11,7 @@
 - [Interpretation](science/interpretation.md): logarithmic versus inverse-error spin cost; no synthesis/time bound, uniform polarization assertion, or arbitrary-input reset.
 - [Critical spin-one branching](science/critical-spin-one.md): r=(sqrt(5)-1)/2, both excited inputs cool and ground maps to probabilities r,r^2; both optimal errors equal B_n+O(1/n), including all coherence entries. Fixed iid bath spin cost scales as inverse-square error, unlike arbitrary engineered spectrum.
 - [Spin-one finite checks](science/critical-spin-one-finite.md): n=2,3 exact errors r; n=4 exact Z=B4=2sqrt(5)-4; invariant bounded from below by B4+r^2/[25(1+r)^4] and above by .4985. No exact finite SU(2) optimum claimed.
-- [Sister resource comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/0564fc6e20b2cea1aa45c4250bb5ec564002527d/science/iid-spin-bath.md): matching fixed iid versus arbitrary bath contract.
+- [Sister resource comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/5628770dbec780545c71daa53d190d704790928c/science/iid-spin-bath.md): matching fixed iid versus arbitrary bath contract.
 - [Verification](verification/README.md): finite numeric and exact cross-checks; proofs in science, not numerical extrapolation.
 - [Related work](references/RELATED_WORK.md): prior Abelian finite bath rank methods and noncommuting thermodynamics literature; targeted novelty comparison.
 - [Learning](learning/MAJIDY_BRIDGE.md): one anchor; [milestones](learning/MILESTONES.md).

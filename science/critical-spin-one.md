@@ -4,14 +4,14 @@ The [qubit beta-swap theorem](diamond-prefactor.md) establishes a sharp differen
 
 ## 1. One fixed bath and one specified channel
 
-The target is spin one with energy basis $`\lvert e\rangle`$, $`e=0,1,2`$, and z-spin weight $`1-e`$. Each bath spin one-half has energies 0 and 1 and unit-gap Gibbs state $`\tau=\operatorname{diag}(1,r)/(1+r)`$. Fix the positive root $`r=(\sqrt 5-1)/2`$. The branching is critical because $`r+r^2=1`$. The ideal channel $`\mathcal T`$ destroys every coherence and maps basis states as follows:
+The target is spin one with energy basis $`\lvert e\rangle`$, $`e=0,1,2`$, and z-spin weight $`1-e`$. Each bath spin one-half has energies 0 and 1 and unit-gap Gibbs state $`\tau=\mathrm{diag}(1,r)/(1+r)`$. Fix the positive root $`r=(\sqrt 5-1)/2`$. The branching is critical because $`r+r^2=1`$. The ideal channel $`\mathcal T`$ destroys every coherence and maps basis states as follows:
 
 | Input | Output |
 |---|---|
 | $`\lvert0\rangle`$ | $`r\lvert1\rangle\langle1\rvert+r^2\lvert2\rangle\langle2\rvert`$ |
 | $`\lvert1\rangle`$ or $`\lvert2\rangle`$ | $`\lvert0\rangle\langle0\rvert`$ |
 
-The ideal channel preserves the target Gibbs state proportional to $`\operatorname{diag}(1,r,r^2)`$. As in the qubit model, allow only one arbitrary joint unitary on the target and $`n`$ independent bath spins, then discard the bath. Require exact commutation either with total z-spin or with all three components. No external reference frame, catalyst, control system prepared separately, measurement or postselection is allowed. A passive mathematical reference in the half-diamond distance is not an implementation resource.
+The ideal channel preserves the target Gibbs state proportional to $`\mathrm{diag}(1,r,r^2)`$. As in the qubit model, allow only one arbitrary joint unitary on the target and $`n`$ independent bath spins, then discard the bath. Require exact commutation either with total z-spin or with all three components. No external reference frame, catalyst, control system prepared separately, measurement or postselection is allowed. A passive mathematical reference in the half-diamond distance is not an implementation resource.
 
 Denote the optimal half-diamond errors by $`e_n^Z`$ and $`e_n^{SU(2)}`$. Write $`q_{\downarrow}=r/(1+r)=r^2`$ for the bath down probability (the original qubit theorem uses the *up* probability $`q`$). Define
 
@@ -149,7 +149,7 @@ The two Clebsch–Gordan factors are simultaneously dominant exactly when $`j'=j
 
 A channel coefficient from $`\lvert e\rangle\langle f\rvert`$ to $`\lvert a\rangle\langle b\rvert`$ vanishes unless $`a-e=b-f`$ by z-covariance. Otherwise the trace over the bath gives a normalized Frobenius Gram of the two amplitude matrices at each initial $`(j,h)`$ and final $`j'`$. Equality of the energy shifts implies that the dominant $`j'`$ relation is the same for both matrices. On that branch the Gram differs from the effective one by $`O((h+1)/j)`$. On every other branch both amplitude matrices are small, giving again $`O((h+1)/j)`$, *not* a square-root error. Explicitly $`\|A\|_F\le\sqrt{g_l}\|A\|_{\mathrm{op}}`$; Cauchy–Schwarz on the normalized Gram removes the multiplicity dimension. There are at most five final $`j'`$ values.
 
-Averaging with $`j\ge cn`$ on the central interval and the bounded geometric mean of $`h`$ makes the discrepancy $`O(1/n)`$ for every coefficient. The exceptional spin sectors, high-h tail and fictitious normalization contribute exponentially small mass. In fixed target dimension, the diamond norm of a channel discrepancy is bounded by a constant times its largest matrix-unit coefficient: expand an arbitrary target-reference state into its nine blocks and use $`\|\rho_{ef}\|_1\le\sqrt{\operatorname{Tr}\rho_{ee}\operatorname{Tr}\rho_{ff}}`$. The full physical channel is therefore within $`O(1/n)`$ half-diamond distance of the effective one. This proves the claimed upper bound for all-component conservation and hence for z-only conservation.
+Averaging with $`j\ge cn`$ on the central interval and the bounded geometric mean of $`h`$ makes the discrepancy $`O(1/n)`$ for every coefficient. The exceptional spin sectors, high-h tail and fictitious normalization contribute exponentially small mass. In fixed target dimension, the diamond norm of a channel discrepancy is bounded by a constant times its largest matrix-unit coefficient: expand an arbitrary target-reference state into its nine blocks and use $`\|\rho_{ef}\|_1\le\sqrt{\mathrm{Tr}\rho_{ee}\mathrm{Tr}\rho_{ff}}`$. The full physical channel is therefore within $`O(1/n)`$ half-diamond distance of the effective one. This proves the claimed upper bound for all-component conservation and hence for z-only conservation.
 
 ## 6. Leading law, reservoir dimension, and the comparison boundary
 
