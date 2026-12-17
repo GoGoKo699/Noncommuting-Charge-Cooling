@@ -1,0 +1,92 @@
+name: Hosted mathematics (validation only)
+
+on:
+  push:
+    branches:
+      - validation/ncc-hosted
+    paths:
+      - '.github/workflows/hosted-ncc.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ncc-hosted-validation
+  cancel-in-progress: true
+
+jobs:
+  capture:
+    if: github.repository == 'GoGoKo699/Noncommuting-Charge-Cooling' && github.ref == 'refs/heads/validation/ncc-hosted'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      CAPTURE_REVISION: '939b6355c11115f98c89fe16453f311b7a340fc6'
+      CAPTURE_TREE: '6d79b5bf0bc537e52de43465b5d948b435890ac5'
+      CAPTURE_MODE: 'full'
+      CAPTURE_PAGE: 'README.md'
+      HELPER_BASE: 'https://raw.githubusercontent.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/d1eb87328731920783070041e53c66bba0cbb00d/verification/hosted_math'
+    steps:
+      - name: Check out the exact scientific source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ env.CAPTURE_REVISION }}
+          persist-credentials: false
+      - name: Confirm checked source
+        run: |
+          set -euo pipefail
+          test "$(git --no-replace-objects rev-parse HEAD)" = "$CAPTURE_REVISION"
+          test "$(git --no-replace-objects rev-parse HEAD^{tree})" = "$CAPTURE_TREE"
+      - name: Fetch the matching already-public helper bytes
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/hosted-helpers"
+          get_helper() {
+            file="$1"
+            expected="$2"
+            curl --proto '=https' --proto-redir '=https' --fail --silent --show-error --location "$HELPER_BASE/$file" --output "$RUNNER_TEMP/hosted-helpers/$file"
+            test "$(git hash-object "$RUNNER_TEMP/hosted-helpers/$file")" = "$expected"
+          }
+          get_helper capture_hosted_math.cjs e8d2c87b345b1c94c11e01b8661f92e4abf8d97d
+          get_helper check_rendered_math.py 1d3bf9810d0dfadb844a48b354af80f9b66924bc
+          get_helper probe_hosted_math.cjs f83ea9da799bee0b53bd5c57315ae2b4b2d9de43
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Install pinned browser and MathJax runtime
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/math-runtime" playwright@1.56.1 mathjax-full@3.2.1
+          node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install chromium
+      - name: Compare exact hosted source against actual GitHub math
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
+          args=(--root "$GITHUB_WORKSPACE" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION")
+          if [[ "$CAPTURE_MODE" == probe ]]; then
+            node "$RUNNER_TEMP/hosted-helpers/probe_hosted_math.cjs" "${args[@]}" --page "$CAPTURE_PAGE" --output "$RUNNER_TEMP/hosted-math"
+          elif [[ "$CAPTURE_MODE" == full ]]; then
+            if node "$RUNNER_TEMP/hosted-helpers/capture_hosted_math.cjs" "${args[@]}" --output "$RUNNER_TEMP/hosted-math"; then
+              exit 0
+            fi
+            report="$RUNNER_TEMP/hosted-math/hosted-report.json"
+            if test -f "$report" && grep -q 'transport_failure: Error: HTTP 50[234]' "$report"; then
+              mv "$RUNNER_TEMP/hosted-math" "$RUNNER_TEMP/hosted-math-first"
+              node "$RUNNER_TEMP/hosted-helpers/capture_hosted_math.cjs" "${args[@]}" --resume-from "$RUNNER_TEMP/hosted-math-first" --output "$RUNNER_TEMP/hosted-math"
+            else
+              exit 1
+            fi
+          else
+            echo 'Unexpected validation mode'
+            exit 2
+          fi
+      - name: Retain actual hosted captures and reports
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: hosted-math-${{ env.CAPTURE_MODE }}-${{ env.CAPTURE_REVISION }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/hosted-math
+            ${{ runner.temp }}/hosted-math-first
+          if-no-files-found: warn
+          retention-days: 14

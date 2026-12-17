@@ -18,7 +18,7 @@ The review supplies the thermodynamic setting and the reason rotational symmetry
 
 ## Conventions and the physical task
 
-Work in units with $`\hbar=1`$. The target $`S`$ is spin one-half. The bath $`B`$ consists of exactly $`n`$ spins, each in the same state $`\tau=\operatorname{diag}(q,1-q)`$ in the up/down basis, where $`1/2\lt q\lt1`$. The resource is the initially supplied number of bath spins, not their Hilbert-space dimension and not a number of repeated experiments.
+Work in units with $`\hbar=1`$. The target $`S`$ is spin one-half. The bath $`B`$ consists of exactly $`n`$ spins, each in the same state $`\tau=\mathrm{diag}(q,1-q)`$ in the up/down basis, where $`1/2\lt q\lt1`$. The resource is the initially supplied number of bath spins, not their Hilbert-space dimension and not a number of repeated experiments.
 
 | Review notation | Project specialization |
 |---|---|
@@ -31,7 +31,7 @@ Work in units with $`\hbar=1`$. The target $`S`$ is spin one-half. The bath $`B`
 An admissible operation is a joint unitary commuting either with $`J_z`$ only or with all three $`J_x,J_y,J_z`$. Its target output is obtained by the partial trace over the bath:
 
 ```math
-\Lambda_U(\rho)=\operatorname{Tr}_B[U(\rho\otimes\tau^{\otimes n})U^\dagger].
+\Lambda_U(\rho)=\mathrm{Tr}_B[U(\rho\otimes\tau^{\otimes n})U^\dagger].
 ```
 
 Measurements, postselection, extra spins, external directional references and catalysts are absent. A formal decomposition of this bath into spin sectors does **not** involve an operational measurement or free resource. See the [model](../science/model.md).

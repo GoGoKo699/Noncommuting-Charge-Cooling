@@ -2,7 +2,7 @@
 
 Does noncommuting-charge conservation forbid raising the target polarization above the bath altogether? No. The distinction is already measurable with three bath spins.
 
-Fix $`1/2<q<1`$, let $`a=q(1-q)`$ and start the target in $`I/2`$. In the same model as [the main result](model.md), use precisely $`n`$ identically polarized spin-half bath particles and a single joint SU(2)-invariant unitary. Allow no other system, measurement, or postselection. The objective in this section is the target's up probability, not complete-channel diamond accuracy.
+Fix $`1/2\lt q\lt 1`$, let $`a=q(1-q)`$ and start the target in $`I/2`$. In the same model as [the main result](model.md), use precisely $`n`$ identically polarized spin-half bath particles and a single joint SU(2)-invariant unitary. Allow no other system, measurement, or postselection. The objective in this section is the target's up probability, not complete-channel diamond accuracy.
 
 ## 1. Exact threshold at three bath spins
 
@@ -37,10 +37,10 @@ The infinite-bath beta-swap target is $`1-(1-q)/(2q)\approx0.785714`$ at this po
 Let $`P=|\uparrow\rangle\langle\uparrow|\otimes I_B`$, $`\gamma=\tau^{\otimes4}`$, and define
 
 ~~~math
-T(U)=\operatorname{Tr}(\gamma PUPU^\dagger).
+T(U)=\mathrm{Tr}(\gamma PUPU^\dagger).
 ~~~
 
-The input state is $`\gamma[P/(2q)+(I-P)/(2(1-q))]`$. Every invariant unitary commutes with $`\gamma`$; using $`\operatorname{Tr}(\gamma P)=q`$ gives
+The input state is $`\gamma[P/(2q)+(I-P)/(2(1-q))]`$. Every invariant unitary commutes with $`\gamma`$; using $`\mathrm{Tr}(\gamma P)=q`$ gives
 
 ~~~math
 p_\uparrow(U)
@@ -70,7 +70,7 @@ These formulas are the usual spin-half Clebsch–Gordan coefficients. The Gibbs 
 
 Write the $`J=1`$ multiplicity unitary in two-plus-one block form. The cosine-sine decomposition forces its two-dimensional same-branch block to have singular values $`1,x`$, and the other same-branch scalar to have magnitude $`x`$, for a single variable $`0\le x\le1`$. The diagonal-block contributions to $`T`$ depend only on $`x^2`$, so orientations and phases in those blocks do not affect those contributions.
 
-The cross-block terms have the form $`2w_0\operatorname{Re}\operatorname{Tr}(A U_0^\dagger)`$ and $`2w_1\operatorname{Re}(U_2\bar D)`$, where $`A`$ is the two-plus-two same-branch block, $`D`$ the one-plus-one same-branch scalar, and $`w_0,w_1>0`$ are thermal-weighted squared Clebsch–Gordan coefficients. Trace norm bounds give minima $`-2w_0(1+x)`$ and $`-2w_1x`$. These are simultaneously attainable.
+The cross-block terms have the form $`2w_0\mathrm{Re}\mathrm{Tr}(A U_0^\dagger)`$ and $`2w_1\mathrm{Re}(U_2\bar D)`$, where $`A`$ is the two-plus-two same-branch block, $`D`$ the one-plus-one same-branch scalar, and $`w_0,w_1\gt 0`$ are thermal-weighted squared Clebsch–Gordan coefficients. Trace norm bounds give minima $`-2w_0(1+x)`$ and $`-2w_1x`$. These are simultaneously attainable.
 
 Indeed, choose $`U_0=-I_2`$, $`U_2=-1`$, and order the $`J=1`$ branch labels as two for the bath spin $`1/2`$, then one for bath spin $`3/2`$. Set
 
@@ -133,7 +133,7 @@ This proves the displayed exact optimum against every permitted SU(2)-invariant 
 p_\uparrow(1/3)=q+\frac{a(2q-1)}6>q
 ~~~
 
-throughout $`1/2<q<1`$.
+throughout $`1/2\lt q\lt 1`$.
 
 ## 4. Significance and limits
 
