@@ -20,8 +20,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
-      CAPTURE_REVISION: '939b6355c11115f98c89fe16453f311b7a340fc6'
-      CAPTURE_TREE: '6d79b5bf0bc537e52de43465b5d948b435890ac5'
+      CAPTURE_REVISION: '4e6f9e1cd5aec6c60a923a8e40478b139b758930'
+      CAPTURE_TREE: '03a25b5a67e4d6acee322645d46dbfcd69922fd0'
       CAPTURE_MODE: 'full'
       CAPTURE_PAGE: 'README.md'
       HELPER_BASE: 'https://raw.githubusercontent.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/d1eb87328731920783070041e53c66bba0cbb00d/verification/hosted_math'
