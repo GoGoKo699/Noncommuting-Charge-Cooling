@@ -91,3 +91,11 @@ The review discusses other operational models, including separate batteries or r
 The project establishes a constructive existence result with unrestricted charge-conserving collective controls and a bath-size lower bound against every such control. It does not claim a local gate or time complexity bound, return the bath unchanged, or prove that all non-Abelian systems cool more slowly. This is a finite-interface comparison between two specified exact conservation laws. See the [interpretation](../science/interpretation.md).
 
 Proceed through the [learning overview](README.md), [30 milestones](MILESTONES.md) and [scientific account](../science/README.md).
+
+## Bridge to a critical multilevel target
+
+The same review's §§I–III and Appendix A supply the conservation, Gibbs and representation framework for the spin-one extension. The target spin is now one, but the bath is still exactly n independent spin halves. Count excitation (down probability $`r/(1+r)`$) instead of up probability to align with the energies 0, 1, 2. The [critical branching proof](../science/critical-spin-one.md) develops the new rank shortage when two excited branches compete for ground capacity and shows how it can be matched by a reversible exchange.
+
+The second step lifts a signed permutation on multiplicity labels to the physical total-spin representation, choosing identical multiplicity blocks at every total magnetic weight. In contrast to the qubit result, a gap can occur twice, so tracking a single coherence multiplier would be insufficient. The proof controls both gap-one transfers as a Gram of amplitudes after the bath partial trace, and also controls the gap-two term. This yields a sharp common leading law despite a strict four-spin separation; the [finite-size certificates](../science/critical-spin-one-finite.md) are worth checking independently.
+
+At milestones M26–M30, compare the two target channels and then the sister project's [bath-supply comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/0564fc6e20b2cea1aa45c4250bb5ec564002527d/science/iid-spin-bath.md): the original qubit result separates conservation laws, whereas the critical spin-one result separates bath-supply classes at leading order. Neither difference is a runtime or circuit-count conclusion.

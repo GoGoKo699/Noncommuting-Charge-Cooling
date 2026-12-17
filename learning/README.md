@@ -13,6 +13,10 @@ The sharp full-rotational-symmetry coefficient is also attained for the complete
 
 Consequently the number of supplied bath spins needed for error $`\varepsilon`$ scales as $`\Theta_q(\log(1/\varepsilon))`$ and $`\Theta_q(1/\varepsilon)`$, respectively. This is a comparison of achievable error using unrestricted collective conserving unitaries, not a bound on their duration or gate count. The bounds include coherent target inputs, not merely a selected readout of a known down-spin.
 
+## Compare two target channels
+
+Changing only the target to spin one and choosing the critical ratio $`r=(\sqrt5-1)/2`$ gives a different result: both symmetry classes have the sharp leading half-diamond error $`(1+r^2)/\sqrt{2\pi r^3n}`$. The [critical spin-one chapter](../science/critical-spin-one.md) follows branching rank counting, matched multiplicity exchanges, deterministic sign cancellation and the full Clebsch–Gordan Gram estimate; [finite checks](../science/critical-spin-one-finite.md) show a strictly higher invariant error at four bath spins. The [sister resource comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/0564fc6e20b2cea1aa45c4250bb5ec564002527d/science/iid-spin-bath.md) distinguishes the identical independent bath assumption from arbitrary bath-Hamiltonian design.
+
 ## Reading route
 
 The single anchor is the 2023 Perspective by **Majidy, Braasch Jr., Lasek, Upadhyaya, Kalev and Yunger Halpern**, *Noncommuting conserved charges in quantum thermodynamics and beyond*. The [source bridge](MAJIDY_BRIDGE.md) identifies its relevant sections, maps its notation and develops the project's missing steps.
@@ -25,6 +29,7 @@ For a short initial route, read these in order:
 2. [Population law](../science/population-law.md): compare rank matching in magnetic sectors with the multiplicity exchange and leakage mechanism of full spin conservation.
 3. [Channel and construction](../science/channel-and-construction.md): check the reference-safe complete-channel bounds, then [read the exact coherence cancellation](../science/diamond-prefactor.md) that attains the rotationally invariant sharp coefficient.
 4. [Finite-bath example](../science/finite-bath.md): see how one, two and three supplied spins differ.
-5. [Interpretation](../science/interpretation.md): recover the matched physical resource comparison, assumptions, limitations and connection with earlier work.
+5. [Critical spin-one comparison](../science/critical-spin-one.md): explain why the leading symmetry penalty vanishes at criticality, even though the four-spin optima differ.
+6. [Interpretation](../science/interpretation.md): recover the matched physical resource comparison, assumptions, limitations and connection with earlier work.
 
 The [science index](../science/README.md) links the complete proof route. The [verification guide](../verification/README.md) describes reproducible finite calculations and their scope. The exact finite checks support the equations; the asymptotic theorems depend on the written arguments. The [primary references](../references/RELATED_WORK.md) identify the inherited scientific results; the single anchor remains distinct from the original research references.

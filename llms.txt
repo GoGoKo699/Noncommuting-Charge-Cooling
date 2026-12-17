@@ -1,6 +1,6 @@
 # Noncommuting Charge Cooling
 
-> Matched finite-reservoir resource law for a qubit beta-swap with commuting versus noncommuting conserved spin charges.
+> Matched finite-reservoir resource laws for a qubit beta-swap and a critical spin-one branching channel with commuting versus noncommuting conserved spin charges.
 
 - [README](README.md): main result and limitations.
 - [Operational model](science/model.md): n identical independent polarized spin-half bath particles, fixed 1/2 < q < 1; one arbitrary deterministic joint unitary commuting with total Jz or all Jx,Jy,Jz; discard bath, no other resources; complete Gibbs-preserving beta-swap, half-diamond metric.
@@ -9,6 +9,9 @@
 - [Sharp channel prefactor](science/diamond-prefactor.md): deterministic weak rotations cancel coherence and attain the population leading constant in SU(2) half-diamond error.
 - [Finite three-spin optimum](science/finite-bath.md): exact maximally mixed target cooling probabilities.
 - [Interpretation](science/interpretation.md): logarithmic versus inverse-error spin cost; no synthesis/time bound, uniform polarization assertion, or arbitrary-input reset.
+- [Critical spin-one branching](science/critical-spin-one.md): r=(sqrt(5)-1)/2, both excited inputs cool and ground maps to probabilities r,r^2; both optimal errors equal B_n+O(1/n), including all coherence entries. Fixed iid bath spin cost scales as inverse-square error, unlike arbitrary engineered spectrum.
+- [Spin-one finite checks](science/critical-spin-one-finite.md): n=2,3 exact errors r; n=4 exact Z=B4=2sqrt(5)-4; invariant bounded from below by B4+r^2/[25(1+r)^4] and above by .4985. No exact finite SU(2) optimum claimed.
+- [Sister resource comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/0564fc6e20b2cea1aa45c4250bb5ec564002527d/science/iid-spin-bath.md): matching fixed iid versus arbitrary bath contract.
 - [Verification](verification/README.md): finite numeric and exact cross-checks; proofs in science, not numerical extrapolation.
 - [Related work](references/RELATED_WORK.md): prior Abelian finite bath rank methods and noncommuting thermodynamics literature; targeted novelty comparison.
 - [Learning](learning/MAJIDY_BRIDGE.md): one anchor; [milestones](learning/MILESTONES.md).
