@@ -1,0 +1,93 @@
+# From noncommuting charges to finite-spin cooling
+
+A spin can exchange polarization with a bath without violating conservation of total spin. But the ability to conserve one component does not imply the ability to conserve all three. This project asks how much a finite bath costs when the desired operation is a specific extremal population transfer, including its action on coherent inputs.
+
+## One selected source
+
+**Shayan Majidy, William F. Braasch Jr., Aleksander Lasek, Twesh Upadhyaya, Amir Kalev, and Nicole Yunger Halpern, *Noncommuting conserved charges in quantum thermodynamics and beyond*.** Nature Reviews Physics **5**, 689–698 (2023), [DOI: 10.1038/s42254-023-00641-9](https://doi.org/10.1038/s42254-023-00641-9). Read the [authors' open copy of the published article](https://quantumsteampunk.umiacs.io/public/docs/Majidy_23_Noncommuting_NatRevPhys.pdf) or [arXiv:2306.00054v2](https://arxiv.org/abs/2306.00054v2), revised 7 September 2023. Section numbering and equation labels below refer to the open [v2 preprint PDF](https://arxiv.org/pdf/2306.00054v2).
+
+The review supplies the thermodynamic setting and the reason rotational symmetry constrains dynamics. Its discussion of the non-Abelian thermal state and representations is particularly relevant. The binomial and Schur-sector optimizations, precise Clebsch–Gordan weights, finite-bath coherence control, and matched resource law are supplied by this project's scientific account, not asserted as results of the review. The [primary research literature](../references/RELATED_WORK.md) remains necessary for scientific attribution and does not constitute a second educational anchor.
+
+| Targeted reading (one anchor) | Connection to the project |
+|---|---|
+| §I, Introduction and collective spin-exchange example | M01–M04: local spin components, globally conserved sums, and commuting versus noncommuting charges. |
+| §II, Early work, especially Eqs. (3)–(4) and the resource-theory discussion | M05–M08: generalized Gibbs weights and restrictions on available operations. The project assumes the supplied bath state rather than proving thermalization. |
+| §III, New physics, Wigner–Eckart discussion | M10–M11, M17–M19: label states by total spin and magnetic weight; understand angular-momentum coupling coefficients. Specific spin-half formulas are derived here. |
+| Appendix A, Schur's lemma and non-Abelian symmetry | M10, M17–M20: the degeneracy mechanism. Use the project's explicit factor-space convention, which distinguishes the multiplicity of an irrep from its dimension. |
+| §III and §V, Outlook | M28–M30: symmetry can restrict control; distinguish the finite-bath operation from dynamical equilibration or claims about general thermalization speeds. |
+
+## Conventions and the physical task
+
+Work in units with $`\hbar=1`$. The target $`S`$ is spin one-half. The bath $`B`$ consists of exactly $`n`$ spins, each in the same state $`\tau=\mathrm{diag}(q,1-q)`$ in the up/down basis, where $`1/2\lt q\lt1`$. The resource is the initially supplied number of bath spins, not their Hilbert-space dimension and not a number of repeated experiments.
+
+| Review notation | Project specialization |
+|---|---|
+| Small system and environment, $`\mathcal S,\mathcal E`$ | Target $`S`$ and bath $`B`$, a tensor product of $`n`$ independent qubits |
+| Globally conserved $`Q_a^{\mathrm{tot}}`$ | $`J_a=J_{S,a}+J_{B,a}`$ for $`a=x,y,z`$ |
+| Generalized thermal state | $`\tau^{\otimes n}=e^{hJ_{B,z}}/Z^n`$, with $`h=\ln[q/(1-q)]`$ |
+| Spin and magnetic quantum numbers | $`j,m`$ for a bath irrep, $`J,M`$ for a total-system irrep |
+| Irrep space and multiplicity | $`V_j`$ of dimension $`2j+1`$ and $`\mathbb C^{g_j}`$ of dimension $`g_j`$ |
+
+An admissible operation is a joint unitary commuting either with $`J_z`$ only or with all three $`J_x,J_y,J_z`$. Its target output is obtained by the partial trace over the bath:
+
+```math
+\Lambda_U(\rho)=\mathrm{Tr}_B[U(\rho\otimes\tau^{\otimes n})U^\dagger].
+```
+
+Measurements, postselection, extra spins, external directional references and catalysts are absent. A formal decomposition of this bath into spin sectors does **not** involve an operational measurement or free resource. See the [model](../science/model.md).
+
+## Population transfer versus a complete channel
+
+Define $`b=(1-q)/q`$. Both allowed classes of unitary preserve the thermal state and are covariant under rotations about the z axis on the reduced target. The complete channel is therefore specified by its downward-input failure probability $`\delta`$ and coherence multiplier $`c`$, defined by
+
+```math
+\Lambda_U(\lvert\uparrow\rangle\langle\downarrow\rvert)
+=c\lvert\uparrow\rangle\langle\downarrow\rvert.
+```
+
+| Input | Desired beta-swap output |
+|---|---|
+| Up | Up with probability $`1-b`$, down with probability $`b`$ |
+| Down | Up with probability one |
+| Up/down coherence | Zero |
+
+Gibbs preservation fixes the down-from-up transfer to $`b(1-\delta)`$. For example, at $`q=3/4`$, $`b=1/3`$. An initially maximally mixed target would leave an ideal beta-swap with up probability $`5/6`$, better than the ordinary SWAP output $`3/4`$. The same channel leaves a target originally in $`\tau`$ unchanged. It is not a reset to the up state regardless of input.
+
+For a population experiment, $`\delta`$ is a directly observable error probability. For a **complete channel**, the convention is the half-diamond distance: a worst-case half-trace distance over target inputs that may be entangled with a passive reference used to define the norm. Testing the down input provides a lower bound, but a construction must also bound $`c`$. The reference in this distance convention is not an available bath resource or a controlling ancilla. See [channel and construction](../science/channel-and-construction.md). The [sharp complete-channel prefactor](../science/diamond-prefactor.md) shows more: a deterministic small adjustment to the multiplicity branch exchanges cancels coherence exactly at sufficiently large bath size while preserving the leading population coefficient. It is not a separate dephasing resource.
+
+## The two ways of counting the bath
+
+When only $`J_z`$ is conserved, count the up-spins. At exactly $`k`$ bath ups and a target down, the conserved sector has $`\binom nk`$ input basis states and $`\binom n{k-1}`$ target-up basis states. A reversible transfer cannot embed more states than the destination dimension; a pairwise basis exchange attains this limit. The initial bath weight in this sector is binomial. Large-deviation estimates after the dimension comparison give exponentially small failure. Choose disjoint unmatched bath labels for the two target inputs when both could retain the target; this erases coherence and makes the same finite-size failure exactly optimal in half-diamond distance.
+
+When all three charges are conserved, use the Schur decomposition
+
+```math
+(\mathbb C^2)^{\otimes n}
+=\bigoplus_j V_j\otimes\mathbb C^{g_j},
+\qquad
+g_j=\binom n{n/2-j}-\binom n{n/2-j-1}.
+```
+
+The multiplicity formula follows by subtracting consecutive magnetic-sector dimensions: each copy of a spin-$`j`$ representation contributes exactly one state at each weight $`m=-j,\ldots,j`$. The dimension $`2j+1`$ of a representation is distinct from its number of copies $`g_j`$. For total target-plus-bath spin-$`J`$ sectors, every allowed unitary has the form
+
+```math
+U=\bigoplus_J I_{V_J}\otimes U_J .
+```
+
+This is the project's application of the Schur symmetry principle: the operation may mix multiplicities but cannot choose a different multiplicity transformation for different magnetic weights in the same irrep.
+
+The next step is specific to this bath. With $`r=j-m`$, the conditional law given $`j`$ is proportional to $`b^r`$ for $`0\le r\le2j`$. At fixed polarization and large $`n`$, typical $`j`$ grows linearly, whereas the expectation of $`r`$ stays bounded. Coupling a down target to this bath divides its amplitude between the total spins $`J=j+1/2`$ and $`J=j-1/2`$. The squared weights are
+
+```math
+\frac{r+1}{2j+1},\qquad \frac{2j-r}{2j+1}.
+```
+
+These are basis-conversion probabilities, not stochastic operations performed by the protocol. Exchanging available multiplicity branches can transfer nearly all population, but the small angular-momentum weights leave an inverse-size error. The converse exploits leakage into orthogonal bath-spin sectors and the cost of retaining amplitude in the same bath-spin sector. The [population-law proof](../science/population-law.md) supplies the complete calculation and the sharp fixed-polarization population coefficient. The [coherence-adjusted construction](../science/diamond-prefactor.md) attains that same coefficient for the optimal complete-channel error.
+
+## What the bridge does not assume
+
+The review discusses other operational models, including separate batteries or reference frames and constraints from local Hamiltonians. None are supplied here. The unpolarized and perfectly polarized endpoints of the bath require separate treatment; the principal resource comparison holds for fixed $`1/2\lt q\lt1`$. Fixed-polarization constants need not be uniform near either endpoint.
+
+The project establishes a constructive existence result with unrestricted charge-conserving collective controls and a bath-size lower bound against every such control. It does not claim a local gate or time complexity bound, return the bath unchanged, or prove that all non-Abelian systems cool more slowly. This is a finite-interface comparison between two specified exact conservation laws. See the [interpretation](../science/interpretation.md).
+
+Proceed through the [learning overview](README.md), [30 milestones](MILESTONES.md) and [scientific account](../science/README.md).

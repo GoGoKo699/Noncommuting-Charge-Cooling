@@ -1,0 +1,30 @@
+# Learn noncommuting-charge cooling
+
+Take a polarized bath of otherwise identical spin-one-half particles and a target spin initially pointing down. An ordinary SWAP transfers the bath polarization to the target. A finite collection of bath spins can do much better: it can approximate the extremal Gibbs-preserving beta-swap. The key question is whether exact conservation of all three spin components changes how many bath spins must be supplied.
+
+At fixed $`1/2\lt q\lt1`$, compare two unitary control models with the same product bath and target channel:
+
+| Conservation requirement | Optimal complete-channel error order |
+|---|---|
+| Total z spin only | $`\exp[-\Theta_q(n)]`$ |
+| All three total spin components | $`\Theta_q(1/n)`$ |
+
+The sharp full-rotational-symmetry coefficient is also attained for the complete channel: $`\lim_{n\to\infty}n e_n^{SU(2)}=2(1-q)/(2q-1)^2`$. In the commuting case, disjoint unmatched bath labels make the finite-size population optimum exactly attainable in half-diamond distance. A deterministic weak rotation of the multiplicity exchange cancels coherence without changing the limiting population coefficient. [Read the prefactor proof](../science/diamond-prefactor.md).
+
+Consequently the number of supplied bath spins needed for error $`\varepsilon`$ scales as $`\Theta_q(\log(1/\varepsilon))`$ and $`\Theta_q(1/\varepsilon)`$, respectively. This is a comparison of achievable error using unrestricted collective conserving unitaries, not a bound on their duration or gate count. The bounds include coherent target inputs, not merely a selected readout of a known down-spin.
+
+## Reading route
+
+The single anchor is the 2023 Perspective by **Majidy, Braasch Jr., Lasek, Upadhyaya, Kalev and Yunger Halpern**, *Noncommuting conserved charges in quantum thermodynamics and beyond*. The [source bridge](MAJIDY_BRIDGE.md) identifies its relevant sections, maps its notation and develops the project's missing steps.
+
+The [30-milestone project map](MILESTONES.md) gives a common sequence of project-level understanding targets: 12 background/preliminaries milestones and 18 narrative/innovation milestones. The first phase connects conservation, Gibbs preservation and spin representations; the second derives the matched optimum and the complete-channel comparison.
+
+For a short initial route, read these in order:
+
+1. [Model and beta-swap task](../science/model.md): understand what the target channel does, what the two conservation laws mean, and which resources are absent.
+2. [Population law](../science/population-law.md): compare rank matching in magnetic sectors with the multiplicity exchange and leakage mechanism of full spin conservation.
+3. [Channel and construction](../science/channel-and-construction.md): check the reference-safe complete-channel bounds, then [read the exact coherence cancellation](../science/diamond-prefactor.md) that attains the rotationally invariant sharp coefficient.
+4. [Finite-bath example](../science/finite-bath.md): see how one, two and three supplied spins differ.
+5. [Interpretation](../science/interpretation.md): recover the matched physical resource comparison, assumptions, limitations and connection with earlier work.
+
+The [science index](../science/README.md) links the complete proof route. The [verification guide](../verification/README.md) describes reproducible finite calculations and their scope. The exact finite checks support the equations; the asymptotic theorems depend on the written arguments. The [primary references](../references/RELATED_WORK.md) identify the inherited scientific results; the single anchor remains distinct from the original research references.
