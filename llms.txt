@@ -1,0 +1,14 @@
+# Noncommuting Charge Cooling
+
+> Matched finite-reservoir resource law for a qubit beta-swap with commuting versus noncommuting conserved spin charges.
+
+- [README](README.md): main result and limitations.
+- [Operational model](science/model.md): n identical independent polarized spin-half bath particles, fixed 1/2 < q < 1; one arbitrary deterministic joint unitary commuting with total Jz or all Jx,Jy,Jz; discard bath, no other resources; complete Gibbs-preserving beta-swap, half-diamond metric.
+- [Population law](science/population-law.md): exact U(1) binomial rank optimum; optimal SU(2) failure has limiting n times failure 2(1-q)/(2q-1)^2. U(1) order n^(-3/2) exp(-n D(1/2||q)).
+- [Construction](science/channel-and-construction.md): precise spin multiplicity branch exchanges and matched reference-safe channel bounds; exact Abelian half-diamond equals population error.
+- [Sharp channel prefactor](science/diamond-prefactor.md): deterministic weak rotations cancel coherence and attain the population leading constant in SU(2) half-diamond error.
+- [Finite three-spin optimum](science/finite-bath.md): exact maximally mixed target cooling probabilities.
+- [Interpretation](science/interpretation.md): logarithmic versus inverse-error spin cost; no synthesis/time bound, uniform polarization assertion, or arbitrary-input reset.
+- [Verification](verification/README.md): finite numeric and exact cross-checks; proofs in science, not numerical extrapolation.
+- [Related work](references/RELATED_WORK.md): prior Abelian finite bath rank methods and noncommuting thermodynamics literature; targeted novelty comparison.
+- [Learning](learning/MAJIDY_BRIDGE.md): one anchor; [milestones](learning/MILESTONES.md).
