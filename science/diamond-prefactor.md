@@ -127,4 +127,4 @@ with $`Z=|\uparrow\rangle\langle\uparrow|-|\downarrow\rangle\langle\downarrow|`$
 
 For the chosen zero-coherence channel the bounds coincide at every sufficiently large finite size. Its sharp population prefactor is the universal lower bound on complete-channel error, proving the theorem.
 
-This result improves the asymptotic channel-accuracy claim without assigning a gate count, geometric control depth, uniform-in-polarization bound or a uniform joint temperature/accuracy crossover. For Abelian conservation, the [exchange construction](channel-and-construction.md) instead attains the exact finite-size population formula as the diamond error.
+The [weak-polarization proof](weak-polarization.md) treats $`q\to1/2`$ separately. In that regime, a full exchange can leave appreciable coherence and still attain the optimal leading channel error. For Abelian conservation, the [exchange construction](channel-and-construction.md) instead attains the exact finite-size population formula as the diamond error.

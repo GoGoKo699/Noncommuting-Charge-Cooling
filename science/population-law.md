@@ -271,4 +271,4 @@ The latter ceiling is attained asymptotically. Within each bath spin $`j`$, choo
 
 Here $`j\to\infty`$ in probability, since $`\Pr(j\leq L)\leq\Pr(|m|\leq L)=O_L(n^{-1/2})`$ for each fixed $`L`$ by the central binomial bound. Averaging over bath spin proves $`\delta_n^{SU(2)}\to1/3`$. At the opposite endpoint $`q=1`$, any ordinary SWAP between the target and a supplied bath spin achieves zero failure for $`n\geq1`$ even under SU(2).
 
-These boundaries do not assert a uniform limit in the joint regime of growing $`n`$ and decreasing polarization. In particular the critical window $`q-1/2=\Theta(n^{-1/2})`$ is not settled here. The sharp coefficient is a fixed-interior-polarization result; its divergence as $`q\downarrow1/2`$ is consistent with the nonzero zero-polarization obstruction.
+The [weak-polarization law](weak-polarization.md) connects the unpolarized endpoint to the interior regime. It treats the complete channel throughout $`2q-1\to0`$, including the window $`q-1/2=\Theta(n^{-1/2})`$ where the highest magnetic weight no longer has probability bounded away from zero.
