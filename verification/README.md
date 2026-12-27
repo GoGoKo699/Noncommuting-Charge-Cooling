@@ -16,7 +16,19 @@ python verification/check_diamond_prefactor.py
 | [check_population_independent.py](check_population_independent.py) | Separate spin-label enumerator; population expressions versus explicit transition amplitudes at one to ten bath spins, three polarizations. |
 | [check_diamond_prefactor.py](check_diamond_prefactor.py) | Direct physical weak-rotation matrices versus signed coherence and population formulas for one to seven bath spins; exact-coherence-free commuting comparator; finite-size sign brackets, roots and convergence. |
 
-The tested input polarizations are interior and fixed. The checks of asymptotic behavior are illustrative finite computations; the uniform-in-rotation-parameter estimate, universal population converse and sharp constant are analytical. These scripts check the actual conserved unitary in small cases rather than fitting a population curve alone. The large-size formulas use representation multiplicities, not exponentially large physical matrices.
+These first three checks use fixed interior polarizations. The checks of asymptotic behavior are illustrative finite computations; the uniform-in-rotation-parameter estimate, universal population converse and sharp constant are analytical. These scripts check the actual conserved unitary in small cases rather than fitting a population curve alone. The large-size formulas use representation multiplicities, not exponentially large physical matrices.
+
+## Weakly polarized baths
+
+Run the [crossover checks](check_weak_polarization.py) from the repository root with Python 3.10 or later and NumPy.
+
+~~~bash
+python verification/check_weak_polarization.py
+~~~
+
+- A direct unitary built from raising-operator kernels checks conservation, down failure and coherence against the existing spin-sector sum for two through six bath spins. At four spins and polarization $`p=1/2`$, matching the first labels gives $`(\delta,c)=(0.3575,0.20875)`$. Changing which unmatched labels overlap gives $`(0.295,0.115)`$. This tests the failure of label independence at finite size.
+- Angular quadrature reconstructs each magnetic Gibbs weight for five and ten spins. Separate spherical integration of a shifted Gaussian checks the crossover integral. The Bell spectrum checks the contribution of residual coherence.
+- Expect three PASS lines and values $`F(0),F(1),F(2),F(4)`$ near 0.333333, 0.275222, 0.170001 and 0.058275. The printed 1,024-spin exchange values are finite examples. The [proof](../science/weak-polarization.md) establishes optimality in the limit.
 
 ## Critical spin-one witnesses
 

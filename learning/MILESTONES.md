@@ -2,7 +2,7 @@
 
 This map organizes the science of noncommuting-charge cooling into exactly **30 milestones**. It is project-defined and shared by every reader; it does not assume a particular learner's background or prior assessment.
 
-The allocation is **12 background/preliminaries** milestones and **18 narrative/innovation** milestones. The background connects qubit states, exact spin conservation, Gibbs preservation, channel error and angular-momentum representations into the matched operational question. The narrative then develops two optimal population-transfer mechanisms, their complete-channel implications, finite-size examples, the critical spin-one branch and the physical resource comparison.
+The allocation is **12 background/preliminaries** milestones and **18 narrative/innovation** milestones. The background connects qubit states, exact spin conservation, Gibbs preservation, channel error and angular-momentum representations into the matched operational question. The narrative then develops two optimal population-transfer mechanisms, their complete-channel implications, finite-size examples, the weak-polarization crossover, the critical spin-one branch and the physical resource comparison.
 
 The selected educational anchor is [Majidy et al., *Noncommuting conserved charges in quantum thermodynamics and beyond*](MAJIDY_BRIDGE.md). Its verified source sections, notation mapping and project-specific bridge are given separately. Section pointers below refer to arXiv:2306.00054v2; "local" indicates derivations supplied by this project rather than the review.
 
@@ -348,24 +348,23 @@ The targets progress from local mechanisms to global conclusions in each phase. 
 
 **Canonical sources.** [interpretation](../science/interpretation.md); [critical spin-one](../science/critical-spin-one.md); [sister bath-supply comparison](https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/5628770dbec780545c71daa53d190d704790928c/science/iid-spin-bath.md); anchor V.
 
-### M29 Scope, endpoints and attribution
+### M29 When the bath loses its direction
 
-**Central question.** What changes when the premises or supplied resources change?
+**Central question.** Why can the error stay finite as the bath grows?
 
-**Understanding target.** Distinguish the interior fixed-q regime from q=1/2 and q=1, recognize that reference frames, correlated baths, external controls and local-gate restrictions define different problems, and credit the inherited thermal and beta-swap concepts separately from the new finite-bath laws.
+**Understanding target.** Resolve a thermal spin sector into coherent states. Show why averaging their directions bounds the axial slope for any invariant unitary. For $`\sqrt n(2q-1)\to a`$ relate the limiting direction to a shifted Gaussian and recover $`F(a)`$. Check the Bell eigenvalues when the exchange leaves coherence $`-F(a)`$. For a diverging scaled polarization, identify why the lower bound must average over all magnetic weights.
 
-**Prerequisites.** M04, M08, M26–M28.
+**Prerequisites.** M09, M17–M19, M23–M26, M28.
 
-**Conceptual connection.** Evaluate finite verification as proof support without claiming it proves all asymptotic statements or exhaustive priority.
+**Conceptual connection.** Distinguish a decomposition used in the proof from a supplied reference frame. Explain why inserting $`2q-1=1/\sqrt n`$ into a fixed-temperature asymptotic gives the wrong prediction.
 
-**Canonical sources.** [interpretation](../science/interpretation.md); anchor II, III, V.
-See also [primary source comparisons](../references/RELATED_WORK.md) and [finite verification](../verification/README.md).
+**Canonical sources.** [Weak polarization](../science/weak-polarization.md), [source bridge](MAJIDY_BRIDGE.md), [primary comparisons](../references/RELATED_WORK.md) and [verification](../verification/README.md). The anchor's sections II–III and Appendix A supply the symmetry background.
 
 ### M30 The complete scientific story
 
 **Central question.** How do the two optimization mechanisms yield one matched conclusion?
 
-**Understanding target.** Explain the common physical task, the commuting rank-matching construction, the noncommuting multiplicity-and-coupling constraint, the optimal population error, and the full-channel guarantee in one coherent account. State why the difference concerns exact conservation of extra noncommuting charges rather than the thermal-state form alone. Explain why the result changes for the critical spin-one target: two branches create a common order-1/sqrt(n) deficit larger than the order-1/n recoupling correction.
+**Understanding target.** Explain the common physical task, the commuting rank-matching construction, the noncommuting multiplicity-and-coupling constraint, the optimal population error, and the full-channel guarantee in one coherent account. State the accuracy threshold as polarization tends to zero. Explain how a perfectly polarized bath permits an exact SWAP and why extending the resources to include a reference frame changes the question. Explain why the result changes for the critical spin-one target: two branches create a common order-1/sqrt(n) deficit larger than the order-1/n recoupling correction.
 
 **Prerequisites.** M01–M29.
 

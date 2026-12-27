@@ -1,6 +1,6 @@
 # Related work and scientific boundary
 
-The original qubit task in this repository is a one-step channel implementation, not equilibration, unrestricted algorithmic cooling, or purification of a collection of replaceable spins. A fixed target spin and exactly $`n`$ bath spins in the independent state $`\tau^{\otimes n}`$ are supplied. The bath polarization $`q`$ is fixed in $`(1/2,1)`$. We compare the same beta-swap target and bath under exact collective $`J_z`$ conservation and exact collective $`J_x,J_y,J_z`$ conservation. The bath is consumed, no other spin or directional reference is supplied, and the unitary acts on target and bath alone.
+The original qubit task in this repository is a one-step channel implementation, not equilibration, unrestricted algorithmic cooling, or purification of a collection of replaceable spins. A fixed target spin and exactly $`n`$ bath spins in the independent state $`\tau^{\otimes n}`$ are supplied. The bath up probability $`q`$ is either fixed in $`(1/2,1)`$ or tends to $`1/2`$ as the bath grows. We compare the same beta-swap target and bath under exact collective $`J_z`$ conservation and exact collective $`J_x,J_y,J_z`$ conservation. The bath is consumed, no other spin or directional reference is supplied, and the unitary acts on target and bath alone.
 
 ## Cooling under symmetries: the closest question
 
@@ -29,7 +29,13 @@ The original qubit task in this repository is a one-step channel implementation,
 
 The mathematical ancestry above includes the target population map, the Abelian sector bound, collective-spin decomposition, and the general insight that conserving dynamics constrain control accuracy. The contribution developed here combines these ingredients with a different resource question: within the same finite iid spin bath, the single-component comparison has exponentially small optimal deficit in the number of spins, whereas exact conservation of all three components forces an inverse-linear deficit. The non-Abelian converse concerns *every* conserving collective unitary on the given target and bath, not merely the branch-exchange construction. The construction also controls the target's coherences: disjoint unmatched labels give the exact Abelian complete-channel optimum, and weak invariant rotations attain the sharp non-Abelian half-diamond coefficient. The result is not solely a state-specific ground population estimate.
 
-The comparison is for fixed polarization and the stated interface; it does not establish efficient synthesis, a minimum duration or work cost, a uniform-in-temperature limit, or a law for more general baths, additional catalysts, batteries, or arbitrary noncommuting charge algebras. The cited works are focused antecedents, not a comprehensive literature survey or proof of priority.
+## Weak polarization and a hidden direction
+
+[Sidles, *Positive P-Representations of the Thermal Operator from Quantum Control Theory*](https://arxiv.org/pdf/quant-ph/0401165) (2004), Theorem 1, supplies the positive spin-coherent representation of a thermal spin. The [weak-polarization proof](../science/weak-polarization.md) derives the weight by filtering the coherent resolution of identity and includes the multiplicities of all bath spins. This represents a density operator. It gives the controller no directional side information.
+
+The resulting angle distribution bounds every invariant unitary through complete positivity of the conditional axial channels. Matched multiplicity exchanges attain the bound on the full channel, including its residual coherence. This differs from the high-temperature state cooling studied by [Bassman Oftelie et al.](https://arxiv.org/abs/2401.09134), whose global rearrangement may change total energy. Here the extra conserved spin components leave a finite channel error when $`\sqrt n(2q-1)`$ stays bounded.
+
+The comparison concerns the stated independent bath. More general spectra, additional reference systems, synthesis cost and other charge algebras are separate questions. The cited works form a targeted literature comparison.
 
 Machine-readable records: [references.bib](references.bib).
 

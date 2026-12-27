@@ -1,6 +1,6 @@
 # Operational model
 
-Let the target be a spin one-half and the bath consist of exactly $`n`$ independent spin-one-half particles. We use units with $`\hbar=1`$, and define $`J_a=\frac12\sum_{i=0}^{n}\sigma_a^{(i)}`$ for the total spin of target (site zero) and bath. The bath is supplied at fixed polarization $`1/2\lt q\lt1`$ in the state
+Let the target be a spin one-half and the bath consist of exactly $`n`$ independent spin-one-half particles. We use units with $`\hbar=1`$, and define $`J_a=\frac12\sum_{i=0}^{n}\sigma_a^{(i)}`$ for the total spin of target (site zero) and bath. The bath is supplied with up probability $`1/2\le q\lt1`$ in the state
 
 ~~~math
 \tau^{\otimes n},\qquad \tau=\mathrm{diag}(q,1-q),\qquad b=(1-q)/q.
@@ -24,8 +24,8 @@ No auxiliary spins, directional reference, correlations, control ancilla, extra 
 The beta-swap $`\mathcal B_b`$ is the extremal qubit population transition preserving $`\tau`$, with input coherences erased:
 
 ~~~math
-\mathcal B_b\begin{pmatrix}p&z\\\overline z&1-p\end{pmatrix}
-=\begin{pmatrix}1-bp&0\\0&bp\end{pmatrix}.
+\mathcal B_b\begin{pmatrix}a&z\\\overline z&1-a\end{pmatrix}
+=\begin{pmatrix}1-ba&0\\0&ba\end{pmatrix}.
 ~~~
 
 Down maps to up, whereas up maps to down with probability $`b`$. The error is
@@ -37,4 +37,4 @@ e_n^G=\min_{U\,\mathrm{allowed\ under}\,G}
 
 A passive reference is allowed in the *definition of the norm*, not as a supplied system used by the protocol. Population error is $`\delta=\Pr(\downarrow\mid\downarrow)`$. Because every allowed joint unitary commutes with total $`J_z`$, it preserves the product target-bath state whose logarithm is affine in total $`J_z`$. The reduced channel is phase covariant and preserves $`\tau`$; it is specified by $`\delta`$ and a complex coherence multiplier $`c`$, with reverse population transition $`b(1-\delta)`$. The down input witnesses a channel error of at least $`\delta`$. If $`c=0`$, channel error exactly equals population error, including arbitrary reference inputs.
 
-All asymptotic claims for interior polarization take $`n\to\infty`$ at fixed $`q`$. Endpoint cases are treated separately in [the population law](population-law.md).
+The [fixed-polarization law](diamond-prefactor.md) takes $`n\to\infty`$ at fixed $`1/2\lt q\lt1`$. The [weak-polarization law](weak-polarization.md) lets $`p=2q-1`$ tend to zero as the bath grows, including $`p=0`$. See also the [endpoint calculations](population-law.md).

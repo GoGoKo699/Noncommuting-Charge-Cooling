@@ -2,11 +2,11 @@
 
 **How much larger must a finite thermal reservoir be when an interaction must conserve three noncommuting spin components instead of just one?**
 
-For the original qubit result, consider a target spin one-half and a reservoir of $`n`$ independently prepared, identically polarized spins, with up probability $`1/2\lt q\lt1`$. The task is the complete Gibbs-preserving beta-swap channel, not unconditional replacement by a pure state. Only a single joint conserving unitary and discarding the reservoir are permitted. We compare exact conservation of total z-spin with exact conservation of all three total spin components, without an extra reference system.
+Consider a target spin one-half and a reservoir of $`n`$ independently prepared, identically polarized spins, with up probability $`1/2\le q\lt1`$. The task is to implement a beta-swap. It sends a down spin to up, reverses an up spin with the probability required to preserve the thermal state, and erases coherence. We apply one joint conserving unitary and discard the reservoir. We compare exact conservation of total z-spin with exact conservation of all three total spin components, without an extra reference system.
 
-## Main result
+## Fixed bath polarization
 
-Let $`e_n`$ be the minimum half-diamond distance to beta-swap. At fixed $`q`$,
+Let $`e_n`$ be the minimum half-diamond distance to beta-swap. At fixed $`1/2\lt q\lt1`$,
 
 ~~~math
 \begin{aligned}
@@ -40,7 +40,20 @@ The effect appears at small sizes, too. For example, a maximally mixed target an
 
 See the [exact finite-bath analysis](science/finite-bath.md) for the three-spin optimum and an attaining unitary.
 
-## Critical spin-one branching: when the leading penalty disappears
+## A weakly polarized reservoir
+
+What happens if a larger bath has less polarization per spin? Put $`p=2q-1`$. For **any** $`p\to0`$ as $`n\to\infty`$, the [weak-polarization law](science/weak-polarization.md) gives
+
+~~~math
+e_n^{SU(2)}
+\sim\int_0^1 x^2 e^{-np^2(1-x^2)/2}\,dx .
+~~~
+
+With all components conserved, **the error vanishes exactly when $`np^2\to\infty`$**. A single rule for exchanging multiplicity labels attains the law without knowing $`p`$. The error measures how uncertain the bath direction remains, even though the unitary never measures that direction.
+
+For example, take $`p=1/\sqrt n`$. The optimal error tends to about $`0.275222`$ under full spin conservation. Under z-spin conservation alone it falls as $`0.166631/\sqrt n`$.
+
+## Critical spin-one branching
 
 For a spin-one rather than a spin-half target, let the energies be 0, 1, 2, fix the critical Gibbs ratio $`r=(\sqrt5-1)/2`$, and target the dephasing channel that sends both excitations to ground and the ground to the excited mixture $`(r,r^2)`$. Use the same independent spin-half reservoir and the same two conservation laws. Write $`p_k=\binom nk r^k/(1+r)^n`$ and $`B_n=\max_k(p_k+r^2p_{k-1})`$. The [complete-channel theorem](science/critical-spin-one.md) gives
 
@@ -69,7 +82,17 @@ Unlike the original qubit task, the leading error is governed by branching rathe
 
 ## Scope
 
-The theorem concerns independent finite-spin baths, exact conservation, globally permitted unitaries and fixed nonzero imperfect polarization. It is not uniform as polarization tends to zero and does not give efficient gate synthesis. The related-work comparison is targeted, not an exhaustive priority claim.
+These laws count independent bath spins under exact conservation and unrestricted collective unitaries. The qubit results cover fixed interior and vanishing polarization. The spin-one result uses the specified critical ratio. Gate synthesis, interaction time and approximate conservation remain outside the comparison. See [related work](references/RELATED_WORK.md) for the scope of the literature review.
+
+## Reproduce the crossover checks
+
+From the repository root with Python 3.10 or later and NumPy, run
+
+~~~bash
+python verification/check_weak_polarization.py
+~~~
+
+The [verification guide](verification/README.md) lists the remaining checks and their dependencies.
 
 ## Purpose and contact
 

@@ -84,9 +84,15 @@ The next step is specific to this bath. With $`r=j-m`$, the conditional law give
 
 These are basis-conversion probabilities, not stochastic operations performed by the protocol. Exchanging available multiplicity branches can transfer nearly all population, but the small angular-momentum weights leave an inverse-size error. The converse exploits leakage into orthogonal bath-spin sectors and the cost of retaining amplitude in the same bath-spin sector. The [population-law proof](../science/population-law.md) supplies the complete calculation and the sharp fixed-polarization population coefficient. The [coherence-adjusted construction](../science/diamond-prefactor.md) attains that same coefficient for the optimal complete-channel error.
 
+## From the review's spin sectors to a spread of directions
+
+Keep the representation labels of Appendix A of the review. Now set $`p=2q-1`$ and let $`p`$ tend to zero. The thermal multiplier in the table becomes $`h=\ln[(1+p)/(1-p)]`$, approximately $`2p`$. At $`p=0`$ rotations leave every bath block invariant. One can therefore represent each block by averaging a spin pointing along a uniformly random direction. At nonzero $`p`$, applying the square root of the thermal operator to that ensemble tilts its directions toward the north pole. The [crossover proof](../science/weak-polarization.md) derives the resulting weights.
+
+To see why the angle matters, take a unit direction $`w`$. A channel that reverses populations along this direction and erases their coherence sends a Bloch vector $`v`$ to $`-w(w\cdot v)`$. For a down input, the new up probability is $`(1+w_z^2)/2`$. A uniform direction has mean $`w_z^2=1/3`$, giving failure $`1/3`$. The proof has two more tasks. It rules out better angular performance by complete positivity and realizes the limiting channel with an invariant exchange. Nobody measures $`w`$. Checking a Bell input shows why the remaining coherence can coexist with the same optimal channel error.
+
 ## What the bridge does not assume
 
-The review discusses other operational models, including separate batteries or reference frames and constraints from local Hamiltonians. None are supplied here. The unpolarized and perfectly polarized endpoints of the bath require separate treatment; the principal resource comparison holds for fixed $`1/2\lt q\lt1`$. Fixed-polarization constants need not be uniform near either endpoint.
+The review discusses other operational models, including separate batteries or reference frames and constraints from local Hamiltonians. None are supplied here. The fixed-polarization error coefficient alone cannot determine the high-temperature limit. The weak-polarization law supplies that limit. At the opposite endpoint, one perfectly polarized bath spin permits exact transfer by SWAP.
 
 The project establishes a constructive existence result with unrestricted charge-conserving collective controls and a bath-size lower bound against every such control. It does not claim a local gate or time complexity bound, return the bath unchanged, or prove that all non-Abelian systems cool more slowly. This is a finite-interface comparison between two specified exact conservation laws. See the [interpretation](../science/interpretation.md).
 
